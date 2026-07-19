@@ -1,0 +1,25 @@
+{
+  "name": "stargraph",
+  "version": "0.1.0",
+  "description": "Agent-friendly analytics over GitHub stars, repo metadata, docs, and relationship signals.",
+  "type": "module",
+  "bin": {
+    "stargraph": "./dist/src/cli.js"
+  },
+  "files": [
+    "dist/src",
+    "README.md"
+  ],
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "test": "npm run build && node --test dist/test/*.test.js",
+    "start": "node dist/src/cli.js"
+  },
+  "engines": {
+    "node": ">=22.5"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.5",
+    "typescript": "^5.7.3"
+  }
+}

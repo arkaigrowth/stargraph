@@ -1,0 +1,11 @@
+node_modules/
+dist/
+*.sqlite
+*.sqlite-wal
+*.sqlite-shm
+.stargraph/
+data/
+*.ndjson
+
+# macOS / editor droppings
+.DS_Store
